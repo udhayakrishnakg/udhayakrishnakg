@@ -73,6 +73,20 @@ https://www.amazon.in/dp/B0D1KGF89S
 
 ---
 
+## 💻 LeetCode Statistics
+
+<p align="center">
+<a href="https://leetcode.com/u/udhayakrishnakg/">
+<img src="https://img.shields.io/badge/LeetCode-udhayakrishnakg-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+</p>
+
+<p align="center">
+<img src="https://leetcard.jacoblin.cool/udhayakrishnakg?theme=dark&font=baloo&ext=heatmap" alt="LeetCode Statistics" />
+</p>
+
+---
+
 ## 📈 GitHub Stats (Only From Public Repo)
 
 ![Udhaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=udhayakrishnakg&show_icons=true&theme=tokyonight)
